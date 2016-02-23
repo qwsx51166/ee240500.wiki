@@ -9,6 +9,7 @@
 * **Related parts of our lab**  
   一開始要先安裝啟動kermit然後安裝下載解壓縮(tar)U-boot檔案到SD卡當中，其中SD卡還要注意分割硬碟區塊大小，之後把SD卡插到實驗用的板子Nitrogen6X上，最後就可以用RS232 to USB來連接電腦，並成功移植U-boot系統到電腦上!
 * **Questions about the topic or our lab**
+
  目前還不熟悉boot loader核心概念，尚未有問題！  
 
 ### OS kernel and file system
@@ -17,4 +18,5 @@
 * **Related parts of our lab**  
  此實驗一樣要將檔案安裝下載並解壓縮(tar)，然後移植到SD卡上，一樣SD卡也要注意分割硬碟區塊大小，完成後將SD卡插入Nitrogen6X上並測試是否登錄成功，完成之後可以透過RAMDISK來登錄做測試，看起來繁瑣的安裝步驟也是對後來的實驗影響頗大！
 * **Questions about the topic or our lab**
+
   目前沒有問題，往往實際操作才會發現問題所在！   
